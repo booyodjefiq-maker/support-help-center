@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Help Center</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+}
+.logo {
+  color: #1877f2;
+  font-size: 24px;
+  font-weight: bold;
+}
+.link-btn {
+  background: #1877f2;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.link-btn:hover {
+  background: #0d65d9;
+}
+
+/* Lock Section */
+.lock-section {
+  background: #dfe3ee;
+  padding: 30px 0;
+}
+.lock-box {
+  width: 100px;
+  height: 100px;
+  margin: auto;
+  background: #654ea3;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 40px;
+}
+
+/* Message */
+.main-message {
+  margin: 20px auto;
+  font-size: 20px;
+  font-weight: bold;
+  max-width: 400px;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
+  padding: 20px;
+  cursor: pointer;
+}
+.modal h2 {
+  margin: 5px 0;
+}
+.modal p {
+  font-size: 14px;
+  color: #555;
+}
+.modal .btn {
+  display: inline-block;
+  background: #1877f2;
+  color: #fff;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 25px;
+  width: 100%;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.modal .btn:hover {
+  background: #0d65d9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">Support Help Center</div>
+  <a href="#" class="link-btn" onclick="goLink(event)">Submit Appeal</a>
+</div>
+
+<div class="lock-section">
+  <div class="lock-box">🔒</div>
+</div>
+
+<div class="main-message">
+Community Standards Violation
+</div>
+
+<div class="modal" onclick="goLink()">
+  <h2>Support Team</h2>
+  <p>
+    We detected activity on your page that does not comply with our policies.
+  </p>
+  <a href="#" class="btn" onclick="goLink(event)">Submit Appeal</a>
+</div>
+
+<script>
+function goLink(e){
+  if(e) e.stopPropagation();
+  window.location.href = "https://solve-restricted-issue-a.surge.sh/";
+}
+</script>
+
+</body>
+</html>
